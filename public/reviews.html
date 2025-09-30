@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews - College Dashboard</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header id="app-header"></header>
+  <main class="container">
+    <h2>Reviews</h2>
+    <section class="card">
+      <h3>Add a Review</h3>
+      <form id="reviewForm" class="form">
+        <div class="row">
+          <label for="collegeSelect">College</label>
+          <select id="collegeSelect" required></select>
+        </div>
+        <div class="row">
+          <label for="rating">Rating (1-5)</label>
+          <input id="rating" type="number" min="1" max="5" required>
+        </div>
+        <div class="row">
+          <label for="comment">Comment</label>
+          <textarea id="comment" rows="3" placeholder="Share your thoughts..." required></textarea>
+        </div>
+        <button class="btn primary" type="submit">Submit Review</button>
+      </form>
+    </section>
+
+    <section>
+      <h3>Latest Reviews</h3>
+      <div id="reviewsList" class="list"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+  <script src="/reviews.js"></script>
+</body>
+</html>
+
+

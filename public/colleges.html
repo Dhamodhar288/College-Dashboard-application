@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colleges - College Dashboard</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header id="app-header"></header>
+  <main class="container">
+    <h2>Explore Colleges</h2>
+
+    <section class="filters">
+      <div class="filter-group">
+        <label for="location">Location</label>
+        <select id="location">
+          <option>All</option>
+          <option>Hyderabad</option>
+          <option>Bangalore</option>
+          <option>Chennai</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="course">Course</label>
+        <select id="course">
+          <option>All</option>
+          <option>CSE</option>
+          <option>ECE</option>
+          <option>MBA</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Fee Range</label>
+        <div class="row">
+          <input id="minFee" type="number" placeholder="Min" min="0">
+          <span>—</span>
+          <input id="maxFee" type="number" placeholder="Max" min="0">
+        </div>
+      </div>
+      <div class="filter-group">
+        <label for="search">Search</label>
+        <input id="search" type="text" placeholder="Search by name">
+      </div>
+      <div class="filter-group">
+        <label for="sort">Sort</label>
+        <select id="sort">
+          <option value="">None</option>
+          <option value="fee_asc">Fee: Low → High</option>
+          <option value="fee_desc">Fee: High → Low</option>
+        </select>
+      </div>
+      <button id="applyFilters" class="btn">Apply</button>
+      <button id="clearFilters" class="btn ghost">Clear</button>
+    </section>
+
+    <section id="collegesGrid" class="grid"></section>
+  </main>
+  <script src="/app.js"></script>
+  <script src="/colleges.js"></script>
+</body>
+</html>
+
+

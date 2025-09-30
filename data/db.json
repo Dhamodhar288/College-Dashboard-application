@@ -1,0 +1,127 @@
+{
+  "colleges": [
+    {
+      "id": "c1",
+      "name": "Alpha Institute of Technology",
+      "location": "Hyderabad",
+      "course": "CSE",
+      "fee": 120000
+    },
+    {
+      "id": "c2",
+      "name": "Beta College of Engineering",
+      "location": "Bangalore",
+      "course": "ECE",
+      "fee": 100000
+    },
+    {
+      "id": "c3",
+      "name": "Gamma School of Business",
+      "location": "Chennai",
+      "course": "MBA",
+      "fee": 150000
+    },
+    {
+      "id": "c4",
+      "name": "Delta University",
+      "location": "Hyderabad",
+      "course": "ECE",
+      "fee": 90000
+    },
+    {
+      "id": "c5",
+      "name": "Epsilon Engineering College",
+      "location": "Bangalore",
+      "course": "CSE",
+      "fee": 140000
+    },
+    {
+      "id": "c6",
+      "name": "Zeta Management Institute",
+      "location": "Chennai",
+      "course": "MBA",
+      "fee": 130000
+    },
+    {
+      "id": "c7",
+      "name": "Eta Tech University",
+      "location": "Hyderabad",
+      "course": "CSE",
+      "fee": 160000
+    },
+    {
+      "id": "c8",
+      "name": "Theta Polytechnic",
+      "location": "Bangalore",
+      "course": "ECE",
+      "fee": 80000
+    },
+    {
+      "id": "c9",
+      "name": "Iota Business School",
+      "location": "Chennai",
+      "course": "MBA",
+      "fee": 110000
+    },
+    {
+      "id": "c10",
+      "name": "Kappa Institute",
+      "location": "Hyderabad",
+      "course": "ECE",
+      "fee": 95000
+    },
+    {
+      "id": "c11",
+      "name": "Lambda College",
+      "location": "Bangalore",
+      "course": "CSE",
+      "fee": 115000
+    },
+    {
+      "id": "c12",
+      "name": "Mu University",
+      "location": "Chennai",
+      "course": "MBA",
+      "fee": 170000
+    }
+  ],
+  "favorites": [
+    "c2",
+    "c3",
+    "c1"
+  ],
+  "reviews": [
+    {
+      "id": "r_1759249506605",
+      "collegeId": "c3",
+      "collegeName": "Gamma School of Business",
+      "rating": 5,
+      "comment": "good educational institute",
+      "createdAt": 1759249506605
+    },
+    {
+      "id": "r_1759249526450",
+      "collegeId": "c1",
+      "collegeName": "Alpha Institute of Technology",
+      "rating": 4,
+      "comment": "good faculty",
+      "createdAt": 1759249526450
+    },
+    {
+      "id": "r_1759249563738",
+      "collegeId": "c5",
+      "collegeName": "Epsilon Engineering College",
+      "rating": 3,
+      "comment": "good environment for studying",
+      "createdAt": 1759249563738
+    },
+    {
+      "id": "r_1759249640096",
+      "collegeId": "c2",
+      "collegeName": "Beta College of Engineering",
+      "rating": 5,
+      "comment": "friendly and enjoying",
+      "createdAt": 1759249640096
+    }
+  ]
+}
